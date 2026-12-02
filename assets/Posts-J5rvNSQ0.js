@@ -1,4 +1,4 @@
-import{r as c,e as d,j as e,P as k,C as m}from"./index-CRhPUOLA.js";const S=`# Skill 交给 MCP 服务端分发之后，版本锁定和内容扫描还得自己做
+import{r as c,e as d,j as e,P as k,C as m}from"./index-BJytWP0Y.js";const S=`# Skill 交给 MCP 服务端分发之后，版本锁定和内容扫描还得自己做
 
 ## 发生了什么
 

@@ -1,4 +1,4 @@
-import{j as e,P as j,S as m,Q as k,r as l,D as x,a as i,F as S}from"./index-CRhPUOLA.js";import{b as f}from"./qa-B1V-L3gY.js";import{p as b}from"./llm-B89I_-Q_.js";import{S as g}from"./samples-CqYcC08E.js";import{b as y}from"./bm25-BUdWKY6U.js";const d=[{key:"role",label:"① 角色",text:"你是 AI Agent 配置的冲突检测专家。分析给定的 MCP 工具列表和 Skill 描述，检测冲突。"},{key:"criteria",label:"② 判定标准",text:`## 冲突类型
+import{j as e,P as j,S as m,Q as k,r as l,D as x,a as i,F as S}from"./index-BJytWP0Y.js";import{b as f}from"./qa-B1V-L3gY.js";import{p as b}from"./llm-B89I_-Q_.js";import{S as g}from"./samples-CqYcC08E.js";import{b as y}from"./bm25-BUdWKY6U.js";const d=[{key:"role",label:"① 角色",text:"你是 AI Agent 配置的冲突检测专家。分析给定的 MCP 工具列表和 Skill 描述，检测冲突。"},{key:"criteria",label:"② 判定标准",text:`## 冲突类型
 - semantic-overlap：两个工具描述的是同一个业务操作，即使参数不同也算重叠
 - skill-mcp-conflict：Skill 为只读/分析类，却绑定了写入/删除类工具
 - orphan-skill：Skill 的业务领域与所有 MCP 都无交集`},{key:"grade",label:"③ 分级",text:`## 严重度
